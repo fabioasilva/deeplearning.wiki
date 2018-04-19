@@ -9,4 +9,4 @@ Cada criatura deve beber água (círculo azul), evitar o fogo (grande círculo v
 ### Topologia:
 Cada criatura tem uma rede neural conforme diagrama a seguir: 
 
-[Funcionamento:](<iframe width="840" height="510" src="https://www.youtube.com/embed/Iv_Fy6Urik4" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>)
+[Funcionamento:](https://youtu.be/Iv_Fy6Urik4)
