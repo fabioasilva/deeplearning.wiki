@@ -1,7 +1,6 @@
 **2)** Implemente uma rede perceptron de múltiplas camadas treinando-a com os seguintes algoritmos:
 
-**b) algoritmo da retropropagação em modo por lote usando a regra delta;<br>
-c) algoritmo da retropropagação usando a regra delta com termo do momento;**
+**c) algoritmo da retropropagação usando a regra delta com termo do momento;**
 
 ### Topologia:
 input_size = 3  # vertices do cubo<br>
