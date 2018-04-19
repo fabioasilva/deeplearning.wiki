@@ -2,7 +2,8 @@
 
 Dica: Considere que os oitos padrões estavam dispostos geometricamente da seguinte forma:
 ![](https://github.com/fabioasilva/deeplearning/blob/master/Padr%C3%A3o%20com%208%20%C3%A1reas.png)
-
+Curiosidade: Padrão obtido utilizando 20 camadas ocultas e 20 de saída
+![](https://github.com/fabioasilva/deeplearning/blob/master/Figure_2.png)
 ### Topologia:
 input_size = 2  # coordenadas x,y<br>
 num_hidden = 6  # 1 para cada padrão de reta<br>
@@ -27,7 +28,7 @@ momentum = 0.01<br>
 [0.7122992166233624, 0.14722308351483004] 1 [1, -1, -1, -1, -1, -1, -1, -1]<br>
 [0.8519988072719924, 0.37285039020116906] 5 [-1, -1, -1, -1, 1, -1, -1, -1]<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/dl_4treina.png)
-![Utilizando 20 camadas ocultas](https://github.com/fabioasilva/deeplearning/blob/master/Figure_2.png)
+
 **Erro quadratico medio:** [1.9757467449578758, 1.3346949195813123, 0.8736277763594588, 0.6367117692111309, 0.631095225938218, 0.6004595353586929, 0.5667602757212152, 0.5636967066632627, 0.48659688537145773, <br>
 :<br>
 0.22517232575950982, 0.19555782486596884, 0.21700280827163645, 0.26576461577738064, 0.22338524380903754, 0.2088332907837631]<br>
@@ -43,8 +44,7 @@ momentum = 0.01<br>
 [-0.09887378673768965, 0.32049075724477794] 2 [-1, 1, -1, -1, -1, -1, -1, -1]<br>
 [0.2255662100814244, -0.027111596061666354] 4 [-1, -1, -1, 1, -1, -1, -1, -1]<br>
 [0.2602946808229456, 0.6901551513430304] 1 [1, -1, -1, -1, -1, -1, -1, -1]<br>
-![](https://github.com/fabioasilva/deeplearning/blob/master/dl_4validacao.png)
-![Com Momentum](https://github.com/fabioasilva/deeplearning/blob/master/dl_4validacao_momentum.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/dl_4validacao_momentum.png)
 ### Matriz de confusão:
 [[   0    0    0    0    0    0    0    0    0]<br>
  [1215   15    0    0   34    0    0    0   20]<br>
