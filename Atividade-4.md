@@ -44,7 +44,7 @@ momentum = 0.01<br>
 [0.2255662100814244, -0.027111596061666354] 4 [-1, -1, -1, 1, -1, -1, -1, -1]<br>
 [0.2602946808229456, 0.6901551513430304] 1 [1, -1, -1, -1, -1, -1, -1, -1]<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/dl_4validacao.png)
-![](https://github.com/fabioasilva/deeplearning/blob/master/dl_4validacao_momentum.png)
+![Com Momentum](https://github.com/fabioasilva/deeplearning/blob/master/dl_4validacao_momentum.png)
 ### Matriz de confusão:
 [[   0    0    0    0    0    0    0    0    0]<br>
  [1215   15    0    0   34    0    0    0   20]<br>
