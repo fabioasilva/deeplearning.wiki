@@ -27,7 +27,7 @@ momentum = 0.01<br>
 [0.7122992166233624, 0.14722308351483004] 1 [1, -1, -1, -1, -1, -1, -1, -1]<br>
 [0.8519988072719924, 0.37285039020116906] 5 [-1, -1, -1, -1, 1, -1, -1, -1]<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/dl_4treina.png)
-<br>Curiosidade: Padrão obtido utilizando 20 camadas ocultas e 20 de saída<br>
+<br>**Curiosidade:** Padrão obtido utilizando 20 camadas ocultas e 20 de saída<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/Figure_2.png)
 
 **Erro quadratico medio:** [1.9757467449578758, 1.3346949195813123, 0.8736277763594588, 0.6367117692111309, 0.631095225938218, 0.6004595353586929, 0.5667602757212152, 0.5636967066632627, 0.48659688537145773, <br>
