@@ -29,8 +29,8 @@ momentum = 0<br>
 0.0004261780128345403, 0.00042620554892057054, 0.0004262327539085855, 0.0004262596222586545, 0.0004262861485216734]<br>
 
 ### Erros de Predição:
-3 pasos:<br>
+**3 pasos:**<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/dl_5-3.png)
 
-10 passos:<br>
+**10 passos:**<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/dl_5-10.png)
