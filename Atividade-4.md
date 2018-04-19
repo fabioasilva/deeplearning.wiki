@@ -1,5 +1,3 @@
-
-***
 **4)** Considere um problema de classificação de padrões constituído de oito padrões. A distribuição dos padrões forma um círculo centrado na origem de raio unitário e contido no círculo um losango também centrado na origem e com lados iguais a raiz de 2. Os dados das classe C1, C2, C3, C4 corresponde aos quatro setores do losango e as outras quatro classes correspondem aos setores delimitados pelo círculo e os lados do losango. Após gerar aleatoriamente dados que venham formar estas distribuições de dados, selecione um conjunto de treinamento e um conjunto de validação. Treine uma rede perceptron para classificar os padrões associados a cada uma das classes. Verifique o desempenho do classificador usando o conjunto de validação e calculando a matriz de confusão.
 
 Dica: Considere que os oitos padrões estavam dispostos geometricamente da seguinte forma:
@@ -49,14 +47,13 @@ momentum = 0.01<br>
 [0.2602946808229456, 0.6901551513430304] 1 [1, -1, -1, -1, -1, -1, -1, -1]<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/dl_4validacao_momentum.png)
 ### Matriz de confusão:
-[[   0    0    0    0    0    0    0    0    0]<br>
- [1215   15    0    0   34    0    0    0   20]<br>
- [   0 1212    5    0    0    0    0    0    9]<br>
- [   0    0 1200    0    0    0    1    0   32]<br>
- [  26    0   53 1177    0    0    0    0   23]<br>
- [   0    0    0    0  733    0    0    0    0]<br>
- [   0   18    0    0    0  625    0    0   21]<br>
- [   0    0    0    0    0    0  690    0    0]<br>
- [   0    0    0   21    0    0    0  671    6]]<br>
+> [[   0    0    0    0    0    0    0    0    0]<br>
+>  [1215   15    0    0   34    0    0    0   20]<br>
+>  [   0 1212    5    0    0    0    0    0    9]<br>
+>  [   0    0 1200    0    0    0    1    0   32]<br>
+>  [  26    0   53 1177    0    0    0    0   23]<br>
+>  [   0    0    0    0  733    0    0    0    0]<br>
+>  [   0   18    0    0    0  625    0    0   21]<br>
+>  [   0    0    0    0    0    0  690    0    0]<br>
+>  [   0    0    0   21    0    0    0  671    6]]<br>
 
-***
