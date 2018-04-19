@@ -8,5 +8,5 @@ Cada criatura deve beber água (círculo azul), evitar o fogo (grande círculo v
 
 ### Topologia:
 Cada criatura tem uma rede neural conforme diagrama a seguir: 
-
+![](https://github.com/fabioasilva/deeplearning/blob/master/Survie_individu.png)
 [Clique aqui para ver o vídeo da aplicação rodando!](https://youtu.be/Iv_Fy6Urik4)
