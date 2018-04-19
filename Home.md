@@ -11,6 +11,10 @@ Padrão 6: x = {1,0,1} com vetor resposta d = {-1.0, -1.0, -1.0, -1.0, -1.0, 1.0
 Padrão 7: x = {1,1,0} com vetor resposta d = {-1.0, -1.0, -1.0, -1.0, -1.0, -1.0, 1.0​, -1.0}<br>
 Padrão 8: x = {1,1,1} com vetor resposta d = {-1.0, -1.0, -1.0, -1.0, -1.0, -1.0, -1.0, 1.0​}<br>
 
+**2)** Implemente uma rede perceptron de múltiplas camadas treinando-a com os seguintes algoritmos:
+
+**a) algoritmo da retropropagação em modo estocástico usando a regra delta;**
+
 ### Topologia:
 input_size = 3  # vertices do cubo<br>
 num_hidden = 0  # não temos neurônios na camada oculta - Perceptron de Rosenblatt (Perceptron de camada única)<br>
@@ -21,7 +25,7 @@ learning_rate = 0.5<br>
 activation_fn = 'signum'<br>
 num_epoch = 15<br>
 batch_size = 1<br>
-momentum = 0.01<br>
+momentum = 0.0<br>
 
 ### Conjunto de treinamento: 80
 [-0.08507569767372145, 0.0916290227954493, -0.09216469532823032] [1, -1, -1, -1, -1, -1, -1, -1]<br>
@@ -31,7 +35,7 @@ momentum = 0.01<br>
 [-0.06690175804279105, 0.05642744344825026, 1.0056267849012048] [-1, 1, -1, -1, -1, -1, -1, -1]<br>
 [0.02926940157977085, -0.045829161816807226, 0.9901299242662494] [-1, 1, -1, -1, -1, -1, -1, -1]<br>
 
-**Erro quadratico medio:** [6.75, 3.75, 3.5, 3.25, 3.0, 1.75, 0.75, 0.75, 0.5, 0.5, 0.5, 0.25, 0.0, 0.0, 0.0]<br>
+**Erro quadratico medio:** [7.25, 3.75, 3.5, 3.75, 2.75, 1.25, 0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]<br>
 ![](/home/fabio/dl_1.png)
 ### Conjunto de validaçao:
 [0, 0, 0] [1, -1, -1, -1, -1, -1, -1, -1] [1, -1, -1, -1, -1, -1, -1, -1]<br>
