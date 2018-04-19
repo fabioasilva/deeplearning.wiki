@@ -25,7 +25,7 @@ momentum = 0.01<br>
 
 **Erro quadratico medio (estocástico):** [7.25, 3.75, 3.5, **3.75**, 2.75, 1.25, 0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]<br>
 **Erro quadratico medio (c/momentum):** [6.75, 3.75, 3.5, 3.25, 3.0, 1.75, 0.75, 0.75, 0.5, 0.5, 0.5, 0.25, 0.0, 0.0, 0.0]
-![](/home/fabio/dl_2c.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/dl_2c.png)
 ### Conjunto de validaçao:
 [0, 0, 0] [1, -1, -1, -1, -1, -1, -1, -1] [1, -1, -1, -1, -1, -1, -1, -1]<br>
 [0, 0, 1] [-1, 1, -1, -1, -1, -1, -1, -1] [-1, 1, -1, -1, -1, -1, -1, -1]<br>
