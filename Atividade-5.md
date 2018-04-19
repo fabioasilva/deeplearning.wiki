@@ -30,7 +30,7 @@ momentum = 0<br>
 
 ### Erros de Predição:
 3 pasos:<br>
-![](/home/fabio/dl_5-3.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/dl_5-3.png)
 
 10 passos:<br>
-/home/fabio/dl_5-10.png
+![](https://github.com/fabioasilva/deeplearning/blob/master/dl_5-10.png)
