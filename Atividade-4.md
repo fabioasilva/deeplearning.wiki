@@ -1,7 +1,7 @@
 **4)** Considere um problema de classificação de padrões constituído de oito padrões. A distribuição dos padrões forma um círculo centrado na origem de raio unitário e contido no círculo um losango também centrado na origem e com lados iguais a raiz de 2. Os dados das classe C1, C2, C3, C4 corresponde aos quatro setores do losango e as outras quatro classes correspondem aos setores delimitados pelo círculo e os lados do losango. Após gerar aleatoriamente dados que venham formar estas distribuições de dados, selecione um conjunto de treinamento e um conjunto de validação. Treine uma rede perceptron para classificar os padrões associados a cada uma das classes. Verifique o desempenho do classificador usando o conjunto de validação e calculando a matriz de confusão.
 
 Dica: Considere que os oitos padrões estavam dispostos geometricamente da seguinte forma:
-![](/home/fabio/Padrão com 8 áreas.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/Padr%C3%A3o%20com%208%20%C3%A1reas.png)
 
 ### Topologia:
 input_size = 2  # coordenadas x,y<br>
