@@ -84,12 +84,11 @@ y_pred = tf.sigmoid(tf.add(tf.matmul(hidden,w2),b2)) #camada de saída<br>
 loss = tf.reduce_mean(tf.squared_difference(y_pred, Y))<br>
 <br>
 optimizer = tf.train.AdamOptimizer(0.1).minimize(loss)<br>
-<br>
 
 ![](https://github.com/fabioasilva/deeplearning/blob/master/holdout.png)
 ![](https://github.com/fabioasilva/deeplearning/blob/master/holdout_loss.png)
 
-# Validaçaão Cruzada
+# Validação Cruzada
 kf = KFold(n_splits=3)<br>
 <br>
 accu_list = []<br>
@@ -102,7 +101,7 @@ for k, (train_index, test_index) in enumerate(kf.split(X=x)):<br>
         train_loss = sess.run(loss, feed_dict={X: X_train, Y: y_train})<br>
         test_loss = sess.run(loss, feed_dict={X: X_test, Y: y_test})<br>
         train_losses.append(train_loss)<br>
-        test_losses.append(test_loss)<br>
+        test_losses.append(test_loss)
 
 ![](https://github.com/fabioasilva/deeplearning/blob/master/validacao_cruzada.png)
 ### Split 1
