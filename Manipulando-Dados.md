@@ -39,7 +39,7 @@ survived<br>
 0            807<br>
 1            490<br>
 
-# Passo 2 - Separar atributos e classes com redução da dimensão - name ticket	cabin	boat	body	home.dest
+### # Passo 2 - Separar atributos e classes com redução da dimensão - name ticket	cabin	boat	body	home.dest
 x = DataFrame(dataset, columns='pclass	sex	age	sibsp	parch	fare	embarked'.split('	'))<br>
 y = DataFrame(dataset['survived'])<br>
 
