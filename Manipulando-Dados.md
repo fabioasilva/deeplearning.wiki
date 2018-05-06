@@ -11,7 +11,7 @@ print(dataset.shape)<br>
 Para iniciar, deve-se analisar os atributos de entrada do dataset, seus tipos e o atributo alvo (label/rótulo). Isso pode ser feito através do Pandas, biblioteca de Python específica para análise e preprocessamento de dados.
 
 print(dataset.describe())<br>
-![](describe.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/describe.png)
 
 # Identificando problemas
 
@@ -54,10 +54,10 @@ Uma vez que o dataset foi analisado e possíveis erros foram corrigidos, é impo
 Dessa forma, nessa etapa, calcule a correlação entre os atributos. Considere utilizar algumas formas de visualização para melhor interpretação dos resultados.
 
 print(x.corr())<br>
-![](corr.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/corr.png)
 scatter_matrix(x)<br>
 plt.show()<br>
-![](correlacao.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/correlacao.png)
 
 # Implementando a Rede Neural
 
@@ -85,7 +85,8 @@ loss = tf.reduce_mean(tf.squared_difference(y_pred, Y))<br>
 optimizer = tf.train.AdamOptimizer(0.1).minimize(loss)<br>
 <br>
 
-![](holdout.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/holdout.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/holdout_loss.png)
 
 # Validaçaão Cruzada
 kf = KFold(n_splits=3)<br>
@@ -102,4 +103,7 @@ for k, (train_index, test_index) in enumerate(kf.split(X=x)):<br>
         train_losses.append(train_loss)<br>
         test_losses.append(test_loss)<br>
 
-![](validacao_cruzada.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/validacao_cruzada.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/vc1_loss.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/vc2_loss.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/vc3_loss.png)
