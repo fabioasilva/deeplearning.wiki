@@ -5,12 +5,12 @@ Nessa atividade, será utilizado como base de dados informações dos passageiro
 ### # Passo 1 - Leitura do dataset
 dataset = read_csv('titanic3.csv') # Problemas com a biblioteca para leitura de xls<br>
 print(dataset.shape)<br>
-(1309, 14)<br>
+**> (1309, 14)<br>**
 # Entendendo o dataset
 
 Para iniciar, deve-se analisar os atributos de entrada do dataset, seus tipos e o atributo alvo (label/rótulo). Isso pode ser feito através do Pandas, biblioteca de Python específica para análise e preprocessamento de dados.
 
-print(dataset.describe())<br>
+print(dataset.describe())<br><br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/describe.png)
 
 # Identificando problemas
@@ -20,17 +20,18 @@ Mesmo com uma base de dados previamente definida, muitas vezes existem problemas
 ### #     Instâncias com informações faltando (NaN) para determinados atributos
 dataset = dataset.dropna(axis=0, subset=['embarked']) # drop<br>
 print(dataset.shape)<br>
-(1307, 14)<br>
+**> (1307, 14)<br>**
 <br>
 dataset = dataset.fillna(dataset.mean()['age':'age']) # fill<br>
 dataset = dataset.fillna(dataset.mean()['fare':'fare']) # fill<br>
 
 ### #     Dados discrepantes e outliers
 dataset.boxplot()<br>
+![](https://github.com/fabioasilva/deeplearning/blob/master/boxplot.png)<br>
 P = percentile(dataset['fare'], [99])<br>
 dataset = dataset[(dataset['fare'] <= P[0])]<br>
 print(dataset.shape)<br>
-(1297, 14)<br>
+**> (1297, 14)<br>**
 <br>
 
 ### #     Dados desbalanceados
@@ -53,8 +54,8 @@ Uma vez que o dataset foi analisado e possíveis erros foram corrigidos, é impo
 
 Dessa forma, nessa etapa, calcule a correlação entre os atributos. Considere utilizar algumas formas de visualização para melhor interpretação dos resultados.
 
-print(x.corr())<br>
-![](https://github.com/fabioasilva/deeplearning/blob/master/corr.png)
+print(x.corr())<br><br>
+![](https://github.com/fabioasilva/deeplearning/blob/master/corr.png)<br>
 scatter_matrix(x)<br>
 plt.show()<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/correlacao.png)
@@ -104,6 +105,9 @@ for k, (train_index, test_index) in enumerate(kf.split(X=x)):<br>
         test_losses.append(test_loss)<br>
 
 ![](https://github.com/fabioasilva/deeplearning/blob/master/validacao_cruzada.png)
+### Split 1
 ![](https://github.com/fabioasilva/deeplearning/blob/master/vc1_loss.png)
+### Split 2
 ![](https://github.com/fabioasilva/deeplearning/blob/master/vc2_loss.png)
+### Split 3
 ![](https://github.com/fabioasilva/deeplearning/blob/master/vc3_loss.png)
