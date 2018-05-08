@@ -3,7 +3,7 @@
 Em um problema real de Redes Neurais, normalmente uma instância pode possuir inúmeras entradas, resultando em uma arquitetura de rede extensa com muitos neurônios e de múltiplas camadas.
 
 Um exemplo comum de aplicação nesse escopo é um classificador de imagens, em que cada entrada representa um neurônio da camada de entrada. Sabendo disso, esse notebook tem como objetivo implementar uma Rede Neural Multicamada (MLP) para o dataset MNIST. O MNIST é um dataset de dígitos escritos a mão, conforme Figura 1.
-
+![](mnist.png)
 A MLP deve ser implementada de forma a utilizar uma arquitetura simples e ainda, assim, obter uma performance elevada. Ao final, três modelos de rede devem ser implementados e comparados. Os detalhes de implementação devem ser justificados a cada questão e será dividido em 5 etapas:
 
 # 1- Leitura, visualização e Préprocessamento do dataset
@@ -21,6 +21,7 @@ def one_hot(true_labels):<br>
 plt.imshow(x_train[5], cmap=plt.get_cmap('gray'))<br>
 plt.title(y_train[5])<br>
 plt.show()<br>
+![](numero_2.png)
 ## Print - informações das instâncias
 img_rows, img_cols = x_train.shape[1], x_train.shape[2]  # dimensões da imagem<br>
 <br>
