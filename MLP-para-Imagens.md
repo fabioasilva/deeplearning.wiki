@@ -15,7 +15,7 @@ def one_hot(true_labels):<br>
     """<br>
     return np_utils.to_categorical(true_labels)<br>
 <br>
-## leitura do dataset
+## Leitura do dataset
 (x_train, y_train), (x_test, y_test) = mnist.load_data()
 ## Visualizar instâncias
 plt.imshow(x_train[5], cmap=plt.get_cmap('gray'))<br>
