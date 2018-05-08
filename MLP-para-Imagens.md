@@ -30,8 +30,8 @@ x_test = x_test.reshape(x_test.shape[0], img_rows * img_cols)<br>
 <br>
 print('Instâncias de treinamento:', x_train.shape[0])<br>
 print('Instâncias de teste:', x_test.shape[0])<br><br>
-**Instâncias de treinamento: 60000**<br>
-**Instâncias de teste: 10000**<br>
+**> Instâncias de treinamento: 60000**<br>
+**> Instâncias de teste: 10000**<br>
 
 ## Normalizar
 x_train = x_train / 255.0<br>
@@ -46,7 +46,7 @@ y_test = one_hot(y_test)<br>
 num_classes = y_train.shape[1]<br>
 print('classes:', num_classes)<br>
 <br>
-**classes: 10**<br>
+**> classes: 10**<br>
 
 # 3- Definição da topologia da rede (camadas e neurônios)
 
