@@ -28,7 +28,10 @@ x_train = x_train.reshape(x_train.shape[0], img_rows * img_cols)<br>
 x_test = x_test.reshape(x_test.shape[0], img_rows * img_cols)<br>
 <br>
 print('Instâncias de treinamento:', x_train.shape[0])<br>
-print('Instâncias de teste:', x_test.shape[0])<br>
+print('Instâncias de teste:', x_test.shape[0])<br><br>
+**Instâncias de treinamento: 60000**<br>
+**Instâncias de teste: 10000**<br>
+
 ## Normalizar
 x_train = x_train / 255.0<br>
 x_test =  x_test / 255.0<br>
@@ -42,6 +45,7 @@ y_test = one_hot(y_test)<br>
 num_classes = y_train.shape[1]<br>
 print('classes:', num_classes)<br>
 <br>
+**classes: 10**<br>
 
 # 3- Definição da topologia da rede (camadas e neurônios)
 
@@ -51,9 +55,6 @@ model.add(Dropout(0.2))<br>
 model.add(Dense(100, activation='relu'))<br>
 model.add(Dropout(0.2))<br>
 model.add(Dense(num_classes, activation='softmax'))<br>
-<br>
-model.summary()<br>
-<br>
 
 # 4- Definir otimizador, função custo e modo do treinamento (batch, mini-batch, estocástico)
 
@@ -74,6 +75,15 @@ score = model.evaluate(x_test, y_test)<br>
 
 # 5- Treinamento e avaliação de resultados
 
+<br>
+model.summary()<br>
+<br>
 print('Test loss:', score[0])<br>
 print('Test accuracy:', score[1])<br>
 
+## Arquitetura 1
+![](arquitetura_1.png)
+## Arquitetura 2
+![](arquitetura_2.png)
+## Arquitetura 3
+![](arquitetura_3.png)
