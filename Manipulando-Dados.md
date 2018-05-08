@@ -110,3 +110,26 @@ for k, (train_index, test_index) in enumerate(kf.split(X=x)):<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/vc2_loss.png)
 ### Split 3
 ![](https://github.com/fabioasilva/deeplearning/blob/master/vc3_loss.png)
+
+# Regularização L2
+
+## Holdout<br>
+loss = tf.reduce_mean(tf.squared_difference(y_pred, Y))<br>
+<br>
+**regularizers = tf.nn.l2_loss(w1) + tf.nn.l2_loss(w2)**<br>
+**loss = tf.reduce_mean(loss + 0.01 * regularizers)**<br>
+<br>
+optimizer = tf.train.AdamOptimizer(0.1).minimize(loss)<br>
+
+![](https://github.com/fabioasilva/deeplearning/blob/master/holdout_L2.png)
+![](https://github.com/fabioasilva/deeplearning/blob/master/holdout_loss_L2.png)
+
+## Validação Cruzada
+
+![](https://github.com/fabioasilva/deeplearning/blob/master/validacao_cruzada_L2.png)
+### Split 1
+![](https://github.com/fabioasilva/deeplearning/blob/master/vc1_loss_L2.png)
+### Split 2
+![](https://github.com/fabioasilva/deeplearning/blob/master/vc2_loss_L2.png)
+### Split 3
+![](https://github.com/fabioasilva/deeplearning/blob/master/vc3_loss_L2.png)
