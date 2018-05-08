@@ -55,7 +55,7 @@ Uma vez que o dataset foi analisado e possíveis erros foram corrigidos, é impo
 Dessa forma, nessa etapa, calcule a correlação entre os atributos. Considere utilizar algumas formas de visualização para melhor interpretação dos resultados.
 
 print(x.corr())<br><br>
-![](https://github.com/fabioasilva/deeplearning/blob/master/corr.png)<br>
+![](https://github.com/fabioasilva/deeplearning/blob/master/corr.png)<br><br>
 scatter_matrix(x)<br>
 plt.show()<br>
 ![](https://github.com/fabioasilva/deeplearning/blob/master/correlacao.png)
